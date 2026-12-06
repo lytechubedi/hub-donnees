@@ -1,50 +1,50 @@
 {
-    "last_updated": "11:38",
+    "last_updated": "20:12",
     "items": [
         {
-            "title": "Tendance : claude",
+            "title": "Tendance : dune",
             "category": "Google Trends Live",
-            "price": "5000+ recherches",
+            "price": "2000+ recherches",
             "viral_score": 99,
             "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
-            "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfGIeHQEgzM9aW4b0zMUJWvtcUQgnvLNOtLhHI23009lPw5uzJJrki1Pi8Teg",
-            "sourcing_url": "https://trends.google.com/trends/explore?q=claude&geo=FR"
+            "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQE2fwJrrq13N-XwLrcBVa94H8suTweA-OlKtcnmeh9S7fZ6oE1BkO2ZyefsQA",
+            "sourcing_url": "https://trends.google.com/trends/explore?q=dune&geo=FR"
         },
         {
-            "title": "Tendance : le pen meloni",
-            "category": "Google Trends Live",
-            "price": "500+ recherches",
-            "viral_score": 98,
-            "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
-            "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFLh8lZ0Ce9EOV88KKmEaAQ5pTQYUeBs4VAFCteidEszvEWndY5qVYR2cYsaw",
-            "sourcing_url": "https://trends.google.com/trends/explore?q=le%20pen%20meloni&geo=FR"
-        },
-        {
-            "title": "Tendance : chaleur",
-            "category": "Google Trends Live",
-            "price": "100+ recherches",
-            "viral_score": 97,
-            "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
-            "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD99zBzz6I9Leg7LQjGxG3EzAsStt0Trtav3lS5XQUmSZGY-X1_JRseKI4URI",
-            "sourcing_url": "https://trends.google.com/trends/explore?q=chaleur&geo=FR"
-        },
-        {
-            "title": "Tendance : australie",
-            "category": "Google Trends Live",
-            "price": "500+ recherches",
-            "viral_score": 96,
-            "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
-            "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuZawW_piF5mpeFPkubKY6_QC8F08aCXRFJzszo8U8klSiq_Zqm6erIad1dKc",
-            "sourcing_url": "https://trends.google.com/trends/explore?q=australie&geo=FR"
-        },
-        {
-            "title": "Tendance : christine haas horoscope",
+            "title": "Tendance : julia roberts",
             "category": "Google Trends Live",
             "price": "200+ recherches",
+            "viral_score": 98,
+            "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
+            "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwpaYeA09kuxkaBkmwwH509zk3DR9DKVzKs0xLuceQ56myBc-6FipwWsmsX6Y",
+            "sourcing_url": "https://trends.google.com/trends/explore?q=julia%20roberts&geo=FR"
+        },
+        {
+            "title": "Tendance : paula badosa",
+            "category": "Google Trends Live",
+            "price": "200+ recherches",
+            "viral_score": 97,
+            "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
+            "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmAlpIGqMlUXXf5kFm6IS6CCMwZxg3CR9GNvGAii8qA8kT8GpJNaEdN-hyI7g",
+            "sourcing_url": "https://trends.google.com/trends/explore?q=paula%20badosa&geo=FR"
+        },
+        {
+            "title": "Tendance : en fanfare france 2",
+            "category": "Google Trends Live",
+            "price": "200+ recherches",
+            "viral_score": 96,
+            "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
+            "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu4Y7q0M7u2RxI23QmvB5Wi5L1VtAVJOmnWXlgGFegMc-0M29RTPmBaC4MzXE",
+            "sourcing_url": "https://trends.google.com/trends/explore?q=en%20fanfare%20france%202&geo=FR"
+        },
+        {
+            "title": "Tendance : leila bekhti",
+            "category": "Google Trends Live",
+            "price": "20000+ recherches",
             "viral_score": 95,
             "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
-            "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTddoQp5unOh1mDpLp95-MqLVGCGhn1u-4nyA6qdgwBO8AEnaE8lwxRysq0Xfc",
-            "sourcing_url": "https://trends.google.com/trends/explore?q=christine%20haas%20horoscope&geo=FR"
+            "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7x2p02dzS0jnBs560JZQsvetiwDIA23fBZeZPCNQoooyVu56Y9o8hURG3sHM",
+            "sourcing_url": "https://trends.google.com/trends/explore?q=leila%20bekhti&geo=FR"
         }
     ]
 }
