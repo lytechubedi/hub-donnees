@@ -1,50 +1,50 @@
 {
-    "last_updated": "21:04",
+    "last_updated": "04:30",
     "items": [
         {
-            "title": "Tendance : barca",
-            "category": "Google Trends Live",
-            "price": "2000+ recherches",
-            "viral_score": 99,
-            "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
-            "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6uCnvNTf17udLzYHglaopacfdIeRR3oujW09LI506IzAbM0QHxx2Bo2dYjkA",
-            "sourcing_url": "https://trends.google.com/trends/explore?q=barca&geo=FR"
-        },
-        {
-            "title": "Tendance : gerard martín",
+            "title": "Tendance : sfr",
             "category": "Google Trends Live",
             "price": "200+ recherches",
-            "viral_score": 98,
+            "viral_score": 99,
             "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
-            "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2BUV7aV6Vc9XXtw0bp_K2WroHZhgraqMI-xC1oGJaPxFyeNR4lhvmbtwLhuo",
-            "sourcing_url": "https://trends.google.com/trends/explore?q=gerard%20mart%C3%ADn&geo=FR"
+            "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7kHOnce7iuLajegLV3Kc6etOlQVPVsEFPcCXZG84pZjlwDgP0y6w6OiH3LJ0",
+            "sourcing_url": "https://trends.google.com/trends/explore?q=sfr&geo=FR"
         },
         {
-            "title": "Tendance : boris atangana",
+            "title": "Tendance : nuggets – lakers",
+            "category": "Google Trends Live",
+            "price": "500+ recherches",
+            "viral_score": 98,
+            "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
+            "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUQu701oKxylrjTC8u-kPtpnsNHGe_VYXVqnOE9DBdBewwG8Dp65tlqopYSNk",
+            "sourcing_url": "https://trends.google.com/trends/explore?q=nuggets%20%E2%80%93%20lakers&geo=FR"
+        },
+        {
+            "title": "Tendance : hawks – magic",
             "category": "Google Trends Live",
             "price": "100+ recherches",
             "viral_score": 97,
             "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
-            "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLByMcJTOLsLrSSBQ1obPr4gz0j9oSmb31UY0d-i3ccerciBeQP0rpqDJ4mHU",
-            "sourcing_url": "https://trends.google.com/trends/explore?q=boris%20atangana&geo=FR"
+            "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZxys6zg8oSnHqi11uk_KG-1lFc4s8sp597ynEVJKjayev1SYgUPuvAeGgMv4",
+            "sourcing_url": "https://trends.google.com/trends/explore?q=hawks%20%E2%80%93%20magic&geo=FR"
         },
         {
-            "title": "Tendance : loto 19 décembre 2026",
+            "title": "Tendance : chris evans",
             "category": "Google Trends Live",
-            "price": "2000+ recherches",
+            "price": "100+ recherches",
             "viral_score": 96,
             "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
-            "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3aFlTLWgxV5FKwX_HTl7TlgK0j2IC-0pVBWRxoP_BGG0p-zYHjYk2GqwZoRM",
-            "sourcing_url": "https://trends.google.com/trends/explore?q=loto%2019%20d%C3%A9cembre%202026&geo=FR"
+            "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE6rmCd5BiJOM4lLdyb95owuoLz5ejvqtDXeICnpglQXuMmMVHEmClu4CDBtU",
+            "sourcing_url": "https://trends.google.com/trends/explore?q=chris%20evans&geo=FR"
         },
         {
-            "title": "Tendance : rivals",
+            "title": "Tendance : fondation brigitte bardot",
             "category": "Google Trends Live",
             "price": "200+ recherches",
             "viral_score": 95,
             "market_context": "Sujet chaud actuellement dans le Top 5 Google France. Volume d'intérêt maximal détecté en temps réel.",
-            "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-O02NoF8Xy596l0ThGFDJj0IkxdGgW73gtvkzGLebkkqBftdCYtITOZxIsHA",
-            "sourcing_url": "https://trends.google.com/trends/explore?q=rivals&geo=FR"
+            "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx-1W_qquj2NsiQZhntjU8cY84ZpApNwqHlpQ7o1tCh1cWvychH6ifhC3ltZ4",
+            "sourcing_url": "https://trends.google.com/trends/explore?q=fondation%20brigitte%20bardot&geo=FR"
         }
     ]
 }
